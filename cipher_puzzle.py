@@ -1,4 +1,5 @@
 from escape_puzzle import EscapePuzzle
+
 class CipherPuzzle(EscapePuzzle):
     def __init__(self, puzzle_name, answer):
         super().__init__("Cipher Terminal", "PISAY")
@@ -7,7 +8,7 @@ class CipherPuzzle(EscapePuzzle):
         print("===== CIPHER TERMINAL =====\n\nDecode the encrypted message:\nQJTBZ\n\nHint: Move each letter one position \nbackward in the alphabet.")
 
     def check_answer(self, user_answer):
-        if self.get_status or self.is_locked_out():
+        if self.get_status() or self.is_locked_out():
             return False
         
         properanswer = str(user_answer).strip().upper()
@@ -19,5 +20,4 @@ class CipherPuzzle(EscapePuzzle):
             self.record_attempt()
             return False
 
-CipherPuzzle("Cipher Terminal", "aISAY")
 

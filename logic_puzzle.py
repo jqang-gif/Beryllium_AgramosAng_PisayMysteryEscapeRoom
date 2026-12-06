@@ -1,4 +1,5 @@
 from escape_puzzle import EscapePuzzle
+
 class LogicPuzzle(EscapePuzzle):
     def __init__(self, puzzle_name, answer):
         super().__init__("Logic Console", 15)
@@ -10,7 +11,7 @@ class LogicPuzzle(EscapePuzzle):
         if self.get_status or self.is_locked_out():
             return False
         
-        properanswer = (user_answer).strip()
+        properanswer = str(user_answer).strip()
 
         try:
             integeranswer = int(properanswer)
@@ -18,7 +19,7 @@ class LogicPuzzle(EscapePuzzle):
             self.record_attempt()
             return False
         
-        if self.is_correct(properanswer):
+        if self.is_correct(str(integeranswer)):
             self.mark_solved()
             return True
         else:
