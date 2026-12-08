@@ -12,14 +12,13 @@ escape_puzzles = [cipher_terminal, logic_console, final_vault]
 def print_escape_success():
     print("====================================")
     print("ESCAPE SUCCESSFUL!")
-    print("\nYou have unlocked the laboratory!")
     print("====================================")
 
 def run_puzzle(puzzle):
     print()
     puzzle.display_puzzle()
-    print()
-    is_right = puzzle.check_answer(input("Enter your answer: "))
+    user_answer = input("Enter your answer: ")
+    is_right = puzzle.check_answer(user_answer)
     print()
 
     if is_right:
