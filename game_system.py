@@ -12,6 +12,7 @@ escape_puzzles = [cipher_terminal, logic_console, final_vault]
 def print_escape_success():
     print("====================================")
     print("ESCAPE SUCCESSFUL!")
+    print("You have unlocked the laboratory")
     print("====================================")
 
 def run_puzzle(puzzle):
