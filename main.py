@@ -1,6 +1,5 @@
 from game_system import solve_current_puzzle, view_attempts, view_progress
 
-
 def main():
     while True:
         print()
