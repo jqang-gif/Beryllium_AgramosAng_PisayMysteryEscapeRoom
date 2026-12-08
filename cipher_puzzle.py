@@ -1,7 +1,8 @@
 from escape_puzzle import EscapePuzzle
-
 class CipherPuzzle(EscapePuzzle):
+
     def __init__(self):
+
         super().__init__("Cipher Terminal", "PISAY")
 
     def display_puzzle(self):
@@ -16,7 +17,7 @@ class CipherPuzzle(EscapePuzzle):
         if self.is_correct(properanswer):
             self.mark_solved()
             return True
+        
         else:
             self.record_attempt()
             return False
-
