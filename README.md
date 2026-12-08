@@ -36,14 +36,38 @@ Each puzzle allows up to three incorrect attempts. If a player reaches three inc
 <img width="1571" height="277" alt="image" src="https://github.com/user-attachments/assets/f18315fb-b020-4642-976a-ccbb69f559c6" />
 
 **File Rollback & Recovery**
+
 Addition of Demo File:
+
 <img width="842" height="70" alt="image" src="https://github.com/user-attachments/assets/57cd0f9f-3a50-42b1-9a14-48b50c04a8e2" />
+
 Deletion of File:
+
 <img width="842" height="70" alt="image" src="https://github.com/user-attachments/assets/95b2a305-8f4f-4881-9231-afeabca8b692" />
 <img width="588" height="195" alt="image" src="https://github.com/user-attachments/assets/d018e6b7-024b-4983-994a-0100da866fab" />
 
 Restoration:
+
 <img width="1027" height="716" alt="image" src="https://github.com/user-attachments/assets/371ac257-af7e-4704-8d3d-86f29cc830e2" />
+
+Rollback
+
+Separate Demo Branch
+
+<img width="736" height="55" alt="image" src="https://github.com/user-attachments/assets/b79efc4a-b608-4ee7-ad1a-1b7480348ee7" />
+
+Intentional Change
+
+<img width="877" height="112" alt="image" src="https://github.com/user-attachments/assets/735ccf18-e51e-4c85-b39c-80666e7e3a1a" />
+
+Git Revert
+
+<img width="639" height="56" alt="image" src="https://github.com/user-attachments/assets/0375721a-2638-4572-9f98-469d7fbb22e4" />
+
+<img width="668" height="144" alt="image" src="https://github.com/user-attachments/assets/4c713e02-99c8-4ee1-bb24-8c58d788c29c" />
+
+
+
 
 
 
