@@ -27,5 +27,6 @@ class CodeVault(EscapePuzzle):
             self.mark_solved()
             return True
 
-        self.record_attempt()
-        return False
+        else:
+            self.record_attempt()
+            return False
