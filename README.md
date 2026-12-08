@@ -21,16 +21,6 @@ Each puzzle allows up to three incorrect attempts. If a player reaches three inc
 <img width="1145" height="785" alt="Screenshot 2026-12-06 155926" src="https://github.com/user-attachments/assets/69a0a3c2-dc92-4ff5-ba68-35134c189022" />
 <img width="1101" height="212" alt="Screenshot 2026-12-06 160045" src="https://github.com/user-attachments/assets/60ce17b7-e99c-4487-8364-86c568dd595c" />
 
-
-**Successful Program Execution**
-
-<img width="1337" height="728" alt="Screenshot 2026-12-06 161805" src="https://github.com/user-attachments/assets/a900a543-9af3-44c7-a512-65a7b190de85" />
-<img width="470" height="695" alt="Screenshot 2026-12-06 161826" src="https://github.com/user-attachments/assets/82507e41-0a0a-4995-afde-0d492ffa1e0e" />
-<img width="445" height="710" alt="Screenshot 2026-12-06 161837" src="https://github.com/user-attachments/assets/948ee93b-ab75-4355-a78a-061dde4cc418" />
-<img width="425" height="713" alt="Screenshot 2026-12-06 161847" src="https://github.com/user-attachments/assets/f847e8a3-1ac1-4dc5-aca3-d889fd2447a0" />
-<img width="395" height="727" alt="Screenshot 2026-12-06 161856" src="https://github.com/user-attachments/assets/ab98ef2e-9342-4840-bf88-bc63c0334955" />
-<img width="880" height="266" alt="Screenshot 2026-12-06 161904" src="https://github.com/user-attachments/assets/8dce3959-3314-4bcf-9a41-19eeecf3238c" />
-
 **Merge Conflict Resolution**
 <img width="1312" height="786" alt="image" src="https://github.com/user-attachments/assets/20aa91b0-e37f-4164-96dc-905507bf272f" />
 <img width="1571" height="277" alt="image" src="https://github.com/user-attachments/assets/f18315fb-b020-4642-976a-ccbb69f559c6" />
@@ -65,6 +55,18 @@ Git Revert
 <img width="639" height="56" alt="image" src="https://github.com/user-attachments/assets/0375721a-2638-4572-9f98-469d7fbb22e4" />
 
 <img width="668" height="144" alt="image" src="https://github.com/user-attachments/assets/4c713e02-99c8-4ee1-bb24-8c58d788c29c" />
+
+
+
+**Successful Program Execution**
+
+<img width="1337" height="728" alt="Screenshot 2026-12-06 161805" src="https://github.com/user-attachments/assets/a900a543-9af3-44c7-a512-65a7b190de85" />
+<img width="470" height="695" alt="Screenshot 2026-12-06 161826" src="https://github.com/user-attachments/assets/82507e41-0a0a-4995-afde-0d492ffa1e0e" />
+<img width="445" height="710" alt="Screenshot 2026-12-06 161837" src="https://github.com/user-attachments/assets/948ee93b-ab75-4355-a78a-061dde4cc418" />
+<img width="425" height="713" alt="Screenshot 2026-12-06 161847" src="https://github.com/user-attachments/assets/f847e8a3-1ac1-4dc5-aca3-d889fd2447a0" />
+<img width="395" height="727" alt="Screenshot 2026-12-06 161856" src="https://github.com/user-attachments/assets/ab98ef2e-9342-4840-bf88-bc63c0334955" />
+<img width="880" height="266" alt="Screenshot 2026-12-06 161904" src="https://github.com/user-attachments/assets/8dce3959-3314-4bcf-9a41-19eeecf3238c" />
+
 
 
 
