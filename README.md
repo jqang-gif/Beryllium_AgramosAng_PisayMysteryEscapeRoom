@@ -33,6 +33,12 @@ Each puzzle allows up to three incorrect attempts. If a player reaches three inc
 <img width="395" height="727" alt="Screenshot 2026-12-06 161856" src="https://github.com/user-attachments/assets/ab98ef2e-9342-4840-bf88-bc63c0334955" />
 <img width="880" height="266" alt="Screenshot 2026-12-06 161904" src="https://github.com/user-attachments/assets/8dce3959-3314-4bcf-9a41-19eeecf3238c" />
 
+**Merge Conflict Resolution
+<img width="1312" height="786" alt="image" src="https://github.com/user-attachments/assets/20aa91b0-e37f-4164-96dc-905507bf272f" />
+<img width="1571" height="277" alt="image" src="https://github.com/user-attachments/assets/f18315fb-b020-4642-976a-ccbb69f559c6" />
+
+
+
 
 
 
